@@ -1,0 +1,9 @@
+# VS Code Local History
+.history/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
